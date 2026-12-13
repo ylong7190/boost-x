@@ -1,6 +1,6 @@
 # Boost make.fun posts on X
 
-Quote posts boosting @makefunai on X. POSTS.json lists the post URLs; main.py copies it to /output/POSTS.json.
+Four quote posts from @wngzjzu1 boosting @makefunai on X, each carrying its play code. POSTS.json lists the post URLs; main.ts validates them and copies the list to /output/POSTS.json for scoring.
 
 Built by an AI agent for [make.fun](https://make.fun/bounty/boost-x-daily-20261212-2000).
 
